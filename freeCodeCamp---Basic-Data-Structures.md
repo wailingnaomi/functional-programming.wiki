@@ -1,3 +1,8 @@
+# Basic Data Structures
+Voordat ik ben begonnen met het opschonen van de data heb ik eerst de _Basis Data Structures_ course gedaan om te oefenen met arrays. Ik heb tijdens de course bijgehouden wat ik niet begreep en vertaald naar het Nederlands zodat ik het beter kan begrijpen, deze documentatie vind je hieronder. Dit is voor mij ook een soort _cheat sheet_ zodat wanneer ik ga coderen.
+
+<br>
+
 `arr.push()` voegt elementen toe aan het **einde** van een array 
 `arr.unshift()` voegt elementen toe aan het **begin** van een array
 
