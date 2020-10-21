@@ -4,4 +4,4 @@
 
 
 ## Research
-👩‍💻 [Basic Data Structures](https://github.com/wailingnaomi/functional-programming/wiki/Basic-Data-Structures)
+👩‍💻 [Basic Data Structures](https://github.com/wailingnaomi/functional-programming/wiki/freeCodeCamp---Basic-Data-Structures)
