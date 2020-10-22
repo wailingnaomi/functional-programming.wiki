@@ -10,6 +10,7 @@ Laurens liet via een college zien hoe je data kan inladen zonder een server te g
 const surveyAnswers = data;
 console.log("dit is alle data:", surveyAnswers)
 ```
+<br>
 
 ### Stap 2. Kolom selecteren
 
@@ -30,6 +31,7 @@ De code kan korter geschreven worden:
 ```jsx
 let vakkenData = surveyAnswers.map( antwoorden => antwoorden[kolom])
 ```
+<br>
 
 ### Stap 3. Antwoorden opschonen
 
@@ -40,11 +42,14 @@ Er worden op verschillende manieren antwoorden gegeven:
 - Gebruik van - en () en idk en x
 - *en* en *of* en */* wordt een komma
 
+<br>
+
 De hoofdletters kan ik converten naar kleine letters door `.toLowerCase()` toe te voegen aan de code. 
 
 ```jsx
 let classesData = surveyAnswers.map(answers => answers[column].toLowerCase())
 ```
+<br>
 
 Verder zijn er ook antwoorden gegeven als *x* of *idk* en *kan niet kiezen*, zulke antwoorden wil ik weghalen uit de data set en vervolgens invullen met n.v.t.:
 
@@ -54,7 +59,7 @@ deleteTrash.forEach(trash => {
     classesData = classesData.map(answers => answers.replace(trash, "n.v.t."))
 })
 ```
-
+<br>
 Nu wil ik alle afkortingen die als antwoord zijn gegeven converten naar hele woorden:
 
 ```jsx
@@ -78,7 +83,7 @@ deleteVID.forEach(woord => {
     classesData = classesData.map(answers => answers.replace(woord, "visual interface design"))
 })
 ```
-
+<br>
 Volgens Sjors kon ik dit makkelijk coderen:
 
 ```jsx
@@ -100,6 +105,7 @@ function vervangWoorden(antwoord) {
   return nieuwAntwoord;
 }
 ```
+<br>
 
 Nu loop ik tegen een probleem aan, namelijk de afkorting *vid**.*** Het vak project indi**vid**ueel heeft de letters vid. Waardoor tussen het woord project individueel, visual interface design komt te staan. Dit probeerde ik toen op te lossen door dit te doen:
 
@@ -124,5 +130,5 @@ const vervangWoordenLijst = {
     "frontend": "frontend development"
   }
 ```
-
+<br>
 Het probleem is nog steeds niet opgelost omdat het nu ook bij *visual* en bij *frontend* voorkomt.
