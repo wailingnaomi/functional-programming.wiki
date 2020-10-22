@@ -7,3 +7,5 @@
 
 ## Research
 👩‍💻 [Basic Data Structures](https://github.com/wailingnaomi/functional-programming/wiki/freeCodeCamp---Basic-Data-Structures)
+
+## Standups
