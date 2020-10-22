@@ -1,6 +1,7 @@
 ✨ Hier vind je alle opdrachten van het vak _Functional Programming_
 
 👩‍💻 [Dataset inzichten](https://github.com/wailingnaomi/functional-programming/wiki/Dataset-insights)
+<br>
 👩‍💻 [Data opschonen](https://github.com/wailingnaomi/functional-programming/wiki/Data-opschonen)
 
 
