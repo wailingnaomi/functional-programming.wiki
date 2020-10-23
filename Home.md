@@ -2,7 +2,7 @@
 
 👩‍💻 [Dataset inzichten](https://github.com/wailingnaomi/functional-programming/wiki/Dataset-insights)
 <br>
-👩‍💻 [Data opschonen](https://github.com/wailingnaomi/functional-programming/wiki/Data-opschonen)
+👩‍💻 [Data opschonen oefenen](https://github.com/wailingnaomi/functional-programming/wiki/Data-opschonen)
 
 
 ## Research
