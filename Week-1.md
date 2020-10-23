@@ -45,3 +45,20 @@
 ### Wat houdt je tegen?
 
 - Het gaat goed, maar weet vaak niet waar ik moet beginnen met coderen
+
+## Vrijdag 23 oktober 2020
+
+### Wat heb je gedaan?
+
+- CMD vakken kolom opgeschoond
+- Gedocumenteert in de wiki
+- readme
+
+### Wat ga je doen?
+
+- Een tweede kolom opschonen
+- Kijken naar RDW
+
+### Wat houdt je tegen?
+
+- Het gaat nog steeds goed, maar weet vaak nog steeds niet waar ik moet beginnen
