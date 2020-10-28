@@ -1,8 +1,11 @@
 ✨ Hier vind je het proces van het vak _Functional Programming_
 
+👩‍💻 [Debrief](https://github.com/wailingnaomi/functional-programming/wiki/Debrief)
+<br>
 👩‍💻 [Dataset inzichten](https://github.com/wailingnaomi/functional-programming/wiki/Dataset-insights)
 <br>
 👩‍💻 [Concept](https://github.com/wailingnaomi/functional-programming/wiki/Concept)
+
 
 
 ## Practice
