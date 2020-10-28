@@ -10,3 +10,4 @@
 
 ## Standups
 👩‍💻 [Week 1](https://github.com/wailingnaomi/functional-programming/wiki/Week-1)
+👩‍💻 [Week 2](https://github.com/wailingnaomi/functional-programming/wiki/Week-2)
