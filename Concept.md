@@ -18,30 +18,30 @@ Nathan gaf als feedback om misschien ook naar tarieven te kijken. Misschien dat 
 
 ### Op welke dagen zijn parkeergelegenheden het meest bezet
 
-- Welke feestdagen zijn er in Nederland en heeft deze invloed op parkeergelegenheden?
+- **Welke feestdagen zijn er in Nederland en heeft deze invloed op parkeergelegenheden?**
 
     Aanname: feestdagen kunnen invloed hebben, maar het kan ook zijn dat sommige parkeergelegenheden gesloten zijn. 
 
 <br>
 
-- Welke dagen wordt er het meest geparkeerd?
+- **Welke dagen wordt er het meest geparkeerd?**
 
     Aanname: op de vrijdagen en zaterdagen omdat mensen dan "vrij" zijn
 
 <br>
 
-- In welke tijd van het jaar wordt het meest geparkeerd? (denk aan seizoenen)
+- **In welke tijd van het jaar wordt het meest geparkeerd?** (denk aan seizoenen)
 
     Aanname: verschillend omdat in de zomer mensen naar het strand gaan en in de winter is het koud 
 
 <br>
 
-- Wat is de maximale tijdsduur dat je mag parkeren en heeft dit invloed op parkeergelegenheden?
+- **Wat is de maximale tijdsduur dat je mag parkeren en heeft dit invloed op parkeergelegenheden?**
 
     Aanname: veel parkeergelegenheden hebben lange tijden als 24u geopend
 
 <br>
 
-- Heeft het tarief invloed op parkeergelegenheden?
+- **Heeft het tarief invloed op parkeergelegenheden?**
 
     Aanname: hoe goedkoper, hoe meer parkeergelegenheden bezet is
