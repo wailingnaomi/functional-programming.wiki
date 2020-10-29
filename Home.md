@@ -8,7 +8,7 @@
 
 
 
-## Practice
+## Oefenen
 👩‍💻 [freeCodeCamp - Basic Data Structures](https://github.com/wailingnaomi/functional-programming/wiki/freeCodeCamp---Basic-Data-Structures)
 <br>
 👩‍💻 [Data opschonen oefenen](https://github.com/wailingnaomi/functional-programming/wiki/Data-opschonen-oefenen)
