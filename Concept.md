@@ -10,7 +10,11 @@ Mogelijke onderzoeksvragen die ik hierbij kan bedenken:
 
 Een andere dataset die Anthony (support-groep 3) gebruikt is de dataset *Speciale Dag*, uit deze dataset kan ik variabele als *NameSpecialDay* of *DateSpecialDay*. 
 
+<hr>
+
+## Feedback
 Nathan gaf als feedback om misschien ook naar tarieven te kijken. Misschien dat deze ook effect hebben op parkeergelegenheden. Nadine gaf mij feedback op mijn onderzoeksvragen die ik goed kan gebruiken. Ik wist nog geen goeie hoofdvraag, zij heeft me daarbij geholpen door haar feedback. Namelijk:
+
 
 ### Op welke dagen zijn parkeergelegenheden het meest bezet
 
