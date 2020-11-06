@@ -66,3 +66,17 @@ Om de normale dagen in de week en de feestdagen te scheiden wil ik een knopje ma
 Het thema is leuk en interessant maar ik heb de dataset verkeerd begrepen waardoor het heel moeilijk is om verder te gaan. Ik moet dus een nieuw concept bedenken.
 
 Een makkelijkere dataset is denk ik [Getekende voertuigen](https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2), hierin staat data van auto's. Variabelen als merk, kleur, datum eerste uitgifte, catalogusprijs en zuinigheidslabel. 
+
+Vragen die mij interessant lijken:
+- Is er een verschil tussen personenauto's en bedrijfsauto's?
+- Is er een verandering in catalogusprijs van personenauto's?
+- Zijn er populaire kenmerken onder personenauto's?
+
+Een hoofdvraag die ik verder wil onderzoeken is de derde en om het interessanter te maken: **Zijn er verschillende populaire kenmerken onder personenauto's door de jaren heen?**.
+
+Deelvragen die ik hierbij kan bedenken zijn:
+- Welke kleur komt het meeste voor onder personenauto's?
+- Welk merk komt het meeste voor onder personenauto's?
+- Zijn de personenauto's zuinig, zoja welk zuinigheidslabel hebben ze?
+- Is er een verschil in catalogusprijs door de jaren heen voor personenauto's?
+
