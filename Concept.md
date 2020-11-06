@@ -61,3 +61,8 @@ Wat is de gemiddelde tijdsduur dat er wordt geparkeerd?
 Om de normale dagen in de week en de feestdagen te scheiden wil ik een knopje maken waar je kan wisselen tussen de "barcharts". 
 
 ![IMG_1371](https://user-images.githubusercontent.com/55541888/98233238-06b7e000-1f5f-11eb-8f25-d5cc3e51008f.jpg)
+
+## Presentatie Volkskrant
+Het thema is leuk en interessant maar ik heb de dataset verkeerd begrepen waardoor het heel moeilijk is om verder te gaan. Ik moet dus een nieuw concept bedenken.
+
+Een makkelijkere dataset is denk ik [Getekende voertuigen](https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2), hierin staat data van auto's. Variabelen als merk, kleur, datum eerste uitgifte, catalogusprijs en zuinigheidslabel. 
