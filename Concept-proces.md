@@ -72,7 +72,7 @@ Vragen die mij interessant lijken:
 - Is er een verandering in catalogusprijs van personenauto's?
 - Zijn er populaire kenmerken onder personenauto's?
 
-Een hoofdvraag die ik verder wil onderzoeken is de derde en om het interessanter te maken: **Zijn er verschillende populaire kenmerken onder personenauto's door de jaren heen?**.
+Een hoofdvraag die ik verder wil onderzoeken is de derde en om het interessanter te maken: **Zijn er verschillende populaire kenmerken onder personenauto's?**.
 
 Deelvragen die ik hierbij kan bedenken zijn:
 - Welke kleur komt het meeste voor onder personenauto's?
